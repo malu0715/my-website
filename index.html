@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="[이름]의 포트폴리오. 생각을 경험으로 만드는 [직무]입니다."
+    />
+    <meta name="theme-color" content="#fff0f8" />
+    <title>[이름] — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Gowun+Dodum&family=Jua&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <svg class="scroll-garland" viewBox="0 0 76 440" aria-hidden="true">
+      <defs>
+        <linearGradient id="garland-thread" x1="20" y1="0" x2="53" y2="440" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#ff75b1" />
+          <stop offset=".5" stop-color="#ffb84d" />
+          <stop offset="1" stop-color="#d787ff" />
+        </linearGradient>
+      </defs>
+      <path class="garland-thread" d="M38 0C11 37 63 64 37 102S12 165 39 202s25 67-2 103-24 70 3 102-7 25-2 33" />
+      <g class="garland-heart heart-one" transform="translate(25 44)"><path d="M0-5C0-16 15-16 15-5c0 10-15 20-15 20S-15 5-15-5C-15-16 0-16 0-5Z" /></g>
+      <g class="garland-heart heart-two" transform="translate(50 116)"><path d="M0-5C0-16 15-16 15-5c0 10-15 20-15 20S-15 5-15-5C-15-16 0-16 0-5Z" /></g>
+      <g class="garland-heart heart-three" transform="translate(24 189)"><path d="M0-5C0-16 15-16 15-5c0 10-15 20-15 20S-15 5-15-5C-15-16 0-16 0-5Z" /></g>
+      <g class="garland-heart heart-four" transform="translate(51 267)"><path d="M0-5C0-16 15-16 15-5c0 10-15 20-15 20S-15 5-15-5C-15-16 0-16 0-5Z" /></g>
+      <g class="garland-heart heart-five" transform="translate(24 345)"><path d="M0-5C0-16 15-16 15-5c0 10-15 20-15 20S-15 5-15-5C-15-16 0-16 0-5Z" /></g>
+      <g class="garland-heart heart-six" transform="translate(47 410)"><path d="M0-5C0-16 15-16 15-5c0 10-15 20-15 20S-15 5-15-5C-15-16 0-16 0-5Z" /></g>
+      <path class="garland-star" d="m51 24 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Zm-32 220 2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5 2.5-6Z" />
+    </svg>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="맨 위로">
+        <span class="wordmark-mark">✳</span> [이름]<span class="wordmark-dot">.</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">메뉴 열기</span>
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+        <a href="#about">ABOUT</a>
+        <a href="#work">WORK</a>
+        <a href="#journey">JOURNEY</a>
+        <a class="nav-contact" href="#contact">LET'S TALK <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero intro-hero section-shell" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> PLANNER PORTFOLIO · PIECE BY PIECE</p>
+          <h1>
+            <span class="name-display">[이름]</span>
+            <span class="name-role">기획으로 조각을 연결합니다<span class="hero-period">.</span></span>
+          </h1>
+          <p class="hero-description">
+            작은 조각들을 찾아 연결하고,<br class="desktop-break" />
+            누구나 즐길 수 있는 경험으로 완성합니다.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#puzzle">퍼즐 완성해 보기 <span>↓</span></a>
+            <a class="text-link" href="#about">저를 소개할게요 <span>↗</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-line"></span>
+            <span>조각을 모두 맞추면<br />기획의 결과가 나타나요.</span>
+          </div>
+        </div>
+        <div class="puzzle-showcase" id="puzzle">
+          <div class="puzzle-panel">
+            <div class="puzzle-topline">
+              <span class="puzzle-label"><span>✳</span> THE PLANNER'S PUZZLE</span>
+              <span class="puzzle-piece-count">9 PIECES</span>
+            </div>
+            <div class="puzzle-heading">
+              <div>
+                <h2>흩어진 조각을<br />제자리에 놓아봐요!</h2>
+                <p>조각을 끌어 맞추거나 조각과 칸을 차례로 눌러요.</p>
+              </div>
+              <span class="puzzle-stamp" aria-hidden="true">IDEA<br />→ PLAN</span>
+            </div>
+            <div class="puzzle-board" id="puzzle-board" role="group" aria-label="완성 그림을 맞추는 3 곱하기 3 퍼즐판"></div>
+            <div class="piece-tray-heading"><span>흩어진 퍼즐 조각</span><span>DRAG &amp; DROP</span></div>
+            <div class="piece-tray" id="piece-tray" role="group" aria-label="퍼즐판에 놓을 조각"></div>
+            <div class="puzzle-footer">
+              <p id="puzzle-status" role="status" aria-live="polite">조각을 끌거나 눌러서 퍼즐판을 채워보세요.</p>
+              <button class="puzzle-reset" id="puzzle-reset" type="button">처음부터 <span>↻</span></button>
+            </div>
+            <div class="puzzle-complete" id="puzzle-complete" hidden>
+              <div class="completion-art">
+                <img src="planner-art.svg" alt="아이디어, 사람, 계획이 연결된 알록달록한 기획 지도" />
+                <span class="completion-spark spark-a">✦</span>
+                <span class="completion-spark spark-b">✳</span>
+                <span class="completion-spark spark-c">✧</span>
+              </div>
+              <p class="completion-kicker">ALL THE PIECES FIT!</p>
+              <h3>짜잔! 아이디어가<br /><span>경험이 됐어요.</span></h3>
+              <p class="completion-copy">기획은 흩어진 조각을 연결해<br />하나의 경험을 만드는 일이니까요.</p>
+              <a class="button button-dark" href="#about">제 이야기도 볼까요? <span>↓</span></a>
+            </div>
+          </div>
+          <span class="puzzle-sparkle puzzle-sparkle-one" aria-hidden="true">✦</span>
+          <span class="puzzle-sparkle puzzle-sparkle-two" aria-hidden="true">✧</span>
+          <span class="puzzle-sparkle puzzle-sparkle-three" aria-hidden="true">✳</span>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <div class="ticker" aria-label="생각하고, 만들고, 다듬습니다">
+        <div class="ticker-track" aria-hidden="true">
+          <span>THINK WITH CURIOSITY</span><i>✳</i><span>MAKE WITH PURPOSE</span><i>✳</i>
+          <span>THINK WITH CURIOSITY</span><i>✳</i><span>MAKE WITH PURPOSE</span><i>✳</i>
+        </div>
+      </div>
+
+      <section class="about section-shell section-space" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 / A LITTLE ABOUT ME</p>
+          <h2>저는 이런 일을<br /><span>좋아합니다.</span></h2>
+        </div>
+        <div class="about-content reveal">
+          <p class="about-lead">
+            안녕하세요, <strong>[직무]</strong> <strong>[이름]</strong>입니다.
+            저는 사람과 아이디어 사이에 다리를 놓고, 오래 기억에 남는 결과물을 만드는 일을 합니다.
+          </p>
+          <p class="about-copy">
+            여기에 나를 설명하는 이야기를 적어주세요. 어떤 일을 해왔는지, 무엇을 중요하게 생각하는지,
+            앞으로 어떤 일을 하고 싶은지 편안한 말투로 소개하면 좋아요. 좋아하는 것과 나만의 일하는
+            방식도 함께 들려주세요.
+          </p>
+          <div class="about-facts">
+            <div><span class="fact-label">BASED IN</span><strong>[지역]</strong></div>
+            <div><span class="fact-label">EXPERIENCE</span><strong>[경력 연차]</strong></div>
+            <div><span class="fact-label">FOCUS</span><strong>[주요 관심 분야]</strong></div>
+          </div>
+          <a class="text-link" href="#contact">함께 이야기 나눠요 <span>↗</span></a>
+        </div>
+        <div class="about-decoration" aria-hidden="true">hello!</div>
+      </section>
+
+      <section class="work section-shell section-space" id="work">
+        <div class="work-heading reveal">
+          <div class="section-heading">
+            <p class="eyebrow">02 / SELECTED WORK</p>
+            <h2>마음과 손으로<br /><span>만든 것들.</span></h2>
+          </div>
+          <p class="work-intro">관심에서 시작해 결과로 이어진<br />작업들을 소개합니다.</p>
+        </div>
+        <div class="project-grid">
+          <a class="project-card project-large reveal" href="#contact" aria-label="[프로젝트 01] 자세히 보기">
+            <div class="project-visual visual-peach">
+              <span class="visual-index">01 — BRANDING</span>
+              <div class="visual-graphic graphic-brand"><span>Brand<br />Project</span><i>✳</i></div>
+              <span class="visual-label">PROJECT<br />PREVIEW</span>
+            </div>
+            <div class="project-meta">
+              <div><span class="project-type">[브랜딩 · 2025]</span><h3>[프로젝트 이름 01]</h3></div>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+          <a class="project-card reveal" href="#contact" aria-label="[프로젝트 02] 자세히 보기">
+            <div class="project-visual visual-lilac">
+              <span class="visual-index">02 — DIGITAL</span>
+              <div class="visual-graphic graphic-digital"><span>GOOD<br />THINGS<br />HAPPEN.</span><i>✦</i></div>
+              <span class="visual-label">PROJECT<br />PREVIEW</span>
+            </div>
+            <div class="project-meta">
+              <div><span class="project-type">[디지털 · 2025]</span><h3>[프로젝트 이름 02]</h3></div>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+          <a class="project-card reveal" href="#contact" aria-label="[프로젝트 03] 자세히 보기">
+            <div class="project-visual visual-yellow">
+              <span class="visual-index">03 — CAMPAIGN</span>
+              <div class="visual-graphic graphic-campaign"><span>Make<br />some<br />noise!</span><i>✹</i></div>
+              <span class="visual-label">PROJECT<br />PREVIEW</span>
+            </div>
+            <div class="project-meta">
+              <div><span class="project-type">[캠페인 · 2024]</span><h3>[프로젝트 이름 03]</h3></div>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+        </div>
+        <p class="project-hint">프로젝트 카드의 이름, 설명, 링크를 나중에 실제 작업으로 바꿔주세요.</p>
+      </section>
+
+      <section class="principles section-shell">
+        <div class="principles-heading reveal">
+          <p class="eyebrow">A FEW THINGS I BELIEVE IN</p>
+          <h2>저를 움직이는<br />세 가지<span> ✳</span></h2>
+        </div>
+        <div class="principle-list">
+          <article class="principle reveal">
+            <span class="principle-number">01</span><div><h3>호기심을 따라가기</h3><p>익숙한 답보다 새로운 질문을 먼저 떠올립니다.</p></div><span class="principle-symbol">↗</span>
+          </article>
+          <article class="principle reveal">
+            <span class="principle-number">02</span><div><h3>함께 더 멀리 가기</h3><p>좋은 협업은 결과물까지 더 좋아지게 만듭니다.</p></div><span class="principle-symbol">♡</span>
+          </article>
+          <article class="principle reveal">
+            <span class="principle-number">03</span><div><h3>끝까지 다듬기</h3><p>작은 디테일이 전체의 인상을 결정한다고 믿어요.</p></div><span class="principle-symbol">✦</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="journey section-shell section-space" id="journey">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 / THE JOURNEY SO FAR</p>
+          <h2>차근차근 쌓아온<br /><span>경험들.</span></h2>
+        </div>
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <span class="timeline-year">2025 — NOW</span><div><h3>[현재 회사 / 활동]</h3><p>[직무] · [주요 역할이나 성과를 한 줄로 적어주세요]</p></div><span class="timeline-pin"></span>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-year">2022 — 2025</span><div><h3>[이전 회사 / 활동]</h3><p>[직무] · [주요 역할이나 성과를 한 줄로 적어주세요]</p></div><span class="timeline-pin"></span>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-year">2018 — 2022</span><div><h3>[학교 / 전공]</h3><p>[전공 또는 기억에 남는 경험을 적어주세요]</p></div><span class="timeline-pin"></span>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-inner section-shell reveal">
+          <p class="eyebrow">HAVE A GOOD PROJECT IN MIND?</p>
+          <h2>같이 멋진 걸<br /><span>만들어볼까요?</span></h2>
+          <p>새로운 기회와 좋은 대화는 언제나 환영이에요.<br />아래 연락처를 실제 정보로 바꿔주세요.</p>
+          <a class="button button-light" href="mailto:">메일 보내기 <span>↗</span></a>
+          <div class="contact-doodle" aria-hidden="true">✳</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="wordmark" href="#home"><span class="wordmark-mark">✳</span> [이름]<span class="wordmark-dot">.</span></a>
+      <p>© <span id="current-year"></span> [이름]. MADE WITH CURIOSITY.</p>
+      <a class="back-top" href="#home">BACK TO TOP ↑</a>
+    </footer>
+  </body>
+</html>

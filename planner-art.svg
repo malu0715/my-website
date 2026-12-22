@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="background" x1="42" y1="26" x2="555" y2="584" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB6D1"/>
+      <stop offset=".52" stop-color="#F980B5"/>
+      <stop offset="1" stop-color="#E9519B"/>
+    </linearGradient>
+    <linearGradient id="core" x1="202" y1="172" x2="398" y2="413" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1A8"/>
+      <stop offset="1" stop-color="#FFAB69"/>
+    </linearGradient>
+    <linearGradient id="bulb" x1="263" y1="220" x2="351" y2="365" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF2"/>
+      <stop offset="1" stop-color="#FFF0C9"/>
+    </linearGradient>
+    <filter id="shadow" x="30" y="34" width="550" height="552" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="13"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.39 0 0 0 0 0.06 0 0 0 0 0.24 0 0 0 0.22 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="55" y="50" width="490" height="490" rx="120" fill="url(#background)"/>
+    <circle cx="95" cy="162" r="52" fill="#FFC5D9" fill-opacity=".42"/>
+    <circle cx="499" cy="419" r="67" fill="#FFB8D3" fill-opacity=".38"/>
+    <path d="M92 344C167 248 226 241 300 300s139 48 208-30" stroke="#FFF5FA" stroke-opacity=".7" stroke-width="3" stroke-dasharray="7 12"/>
+    <path d="M146 128c14-23 51-23 65 0 12 20 1 43-18 54-9 5-13 12-13 22h-19c0-15 5-29 20-38 12-7 19-17 13-29-8-17-33-17-42 0l-18-9Z" fill="#F9FFFD"/>
+    <path d="M164 213h31v10h-31zm5 17h21v8h-21z" fill="#F9FFFD"/>
+    <path d="m470 122 10 24 24 10-24 10-10 24-10-24-24-10 24-10 10-24Z" fill="#FFF2A6"/>
+    <path d="m124 414 7 17 17 7-17 7-7 17-7-17-17-7 17-7 7-17Z" fill="#FFEA8E"/>
+    <path d="m469 303 6 14 14 6-14 6-6 14-6-14-14-6 14-6 6-14Z" fill="#FBE8FF"/>
+    <circle cx="427" cy="197" r="6" fill="#FFF6FC"/>
+    <circle cx="188" cy="470" r="5" fill="#FFF6FC"/>
+    <circle cx="394" cy="466" r="8" fill="#FFD866"/>
+    <rect x="87" y="265" width="113" height="87" rx="18" fill="#FFF9F5" transform="rotate(-8 87 265)"/>
+    <path d="m112 300 9 10 19-21" stroke="#54C6A0" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+    <path d="M147 296h31M144 312h23" stroke="#DB79A4" stroke-linecap="round" stroke-width="5"/>
+    <rect x="401" y="349" width="104" height="84" rx="18" fill="#FFF9F5" transform="rotate(8 401 349)"/>
+    <circle cx="434" cy="382" r="9" fill="#F36C9E"/>
+    <circle cx="463" cy="389" r="9" fill="#FFC94F"/>
+    <circle cx="445" cy="411" r="9" fill="#9D73E8"/>
+    <path d="m434 382 29 7-18 22-11-29Z" stroke="#C579A0" stroke-linejoin="round" stroke-width="3"/>
+    <circle cx="300" cy="307" r="122" fill="#FFF5FA" fill-opacity=".4"/>
+    <circle cx="300" cy="307" r="101" fill="url(#core)"/>
+    <path d="M302 217c-40 0-68 31-68 69 0 26 12 45 32 61 10 8 15 20 15 31h42c0-11 5-23 15-31 20-16 32-35 32-61 0-38-28-69-68-69Z" fill="url(#bulb)" stroke="#E87592" stroke-width="7"/>
+    <path d="M281 383h42m-38 14h34m-28 14h22" stroke="#E87592" stroke-linecap="round" stroke-width="8"/>
+    <path d="m301 248 8 25 25 8-25 8-8 25-8-25-25-8 25-8 8-25Z" fill="#F5B541"/>
+    <path d="m352 265 4 12 12 4-12 4-4 12-4-12-12-4 12-4 4-12Z" fill="#F3A5BF"/>
+    <path d="M291 337c5 8 14 8 19 0" stroke="#E59B69" stroke-linecap="round" stroke-width="5"/>
+    <rect x="211" y="464" width="178" height="37" rx="18.5" fill="#FFF8FC" fill-opacity=".88"/>
+    <text x="300" y="488" fill="#A93070" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" text-anchor="middle">IDEA INTO EXPERIENCE</text>
+  </g>
+</svg>
